@@ -16,7 +16,7 @@ I’m sharing these conversations because I’m curious what you might catch tha
 
 On page 4, I go a step further. How would I tell the difference between someone who’s learned to think independently and someone who’s learned to disagree convincingly?
 
-[Read the transcript](./What-Correction/What-Correction.md) · [PDF](./What-Correction/What-Correction.pdf) · [Original chat](https://chatgpt.com/share/6b3548fa-2938-83e8-8bfb-e231d8d20873)
+[Read the transcript](./What-Correction.md) · [PDF](./What-Correction.pdf) · [Original chat](https://chatgpt.com/share/6b3548fa-2938-83e8-8bfb-e231d8d20873)
 
 ## [Dinner for Two](./Dinner-for-Two/)
 
@@ -26,7 +26,7 @@ On page 4, I go a step further. How would I tell the difference between someone 
 
 By page 7, we’ve gone from *The Phantom Tollbooth* to a strand of spaghetti. ChatGPT comes back to the word *all*. If I waited for every last piece of evidence, when would I ever make a decision?
 
-[Read the transcript](./Dinner-for-Two/Dinner-for-Two.md) · [PDF](./Dinner-for-Two/Dinner-for-Two.pdf) · [Original chat](https://chatgpt.com/share/6b247d5c-7e7c-83e8-a3a4-1d9ae1217a49)
+[Read the transcript](./Dinner-for-Two.md) · [PDF](./Dinner-for-Two.pdf) · [Original chat](https://chatgpt.com/share/6b247d5c-7e7c-83e8-a3a4-1d9ae1217a49)
 
 ## [Agency vs. Convenience](./Agency-vs-Convenience/)
 
@@ -40,7 +40,7 @@ ChatGPT suggests that exhausted societies drift toward handing decisions over to
 
 How much does that example settle? What would we still have to find out?
 
-[Read the transcript](./Agency-vs-Convenience/Agency-vs-Convenience.md) · [Illustrated PDF](./Agency-vs-Convenience/Agency-vs-Convenience.pdf) · [Original chat](https://chatgpt.com/share/69872ee0-a8b0-8005-94cb-8bf12e4636ab)
+[Read the transcript](./Agency-vs-Convenience.md) · [Illustrated PDF](./Agency-vs-Convenience.pdf) · [Original chat](https://chatgpt.com/share/69872ee0-a8b0-8005-94cb-8bf12e4636ab)
 
 ---
 
